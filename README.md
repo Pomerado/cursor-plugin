@@ -77,7 +77,7 @@ Add this entry to `~/.cursor/mcp.json` to use Pomerado in every project, or to `
 
 ### Without an account
 
-Pomerado's public read-only tools that need no website login run without an account, within a daily limit. To start there, use this entry in `mcp.json` instead. It has no sign-in.
+Pomerado's public read-only tools that need no website login run without an account, within a free limit. To start there, use this entry in `mcp.json` instead. It has no sign-in.
 
 ```json
 {
