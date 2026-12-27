@@ -95,7 +95,7 @@ When you want tools that sign in to a website, change something on it or build s
 
 Pomerado signs you in with OAuth, so there's no API key to copy.
 
-1. Add Pomerado with any of the steps above
+1. Add Pomerado with any of the steps above except Without an account
 2. When Cursor asks, open Pomerado's sign-in page in your browser
 3. Sign in with Google, GitHub or email, then approve Cursor. Your first sign-in creates a free account
 4. Cursor lists the Pomerado tools once sign-in succeeds
